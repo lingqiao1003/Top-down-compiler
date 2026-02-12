@@ -1,0 +1,15 @@
+{
+    a = 10;
+    b = 20;
+    c = a + b * 2;
+    if (a < b) {
+        d = a + b;
+        e = c - a;
+    } else {
+        d = a - b;
+    }
+    while (a < 100) {
+        a = a + 1;
+    }
+    result = a + b + c;
+}
